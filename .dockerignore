@@ -1,0 +1,9 @@
+.git
+vendor
+data/data.csv
+data/data.json
+data/real-data.csv
+data/real-data.json
+.idea
+.tempest
+.DS_Store

@@ -1,0 +1,13 @@
+services:
+  php:
+    build: .
+    container_name: 100m-challenge
+    volumes:
+      - .:/app
+    deploy:
+      resources:
+        limits:
+          cpus: "2"
+          memory: 1.9G
+    stdin_open: true
+    tty: true
